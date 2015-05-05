@@ -10,7 +10,4 @@ Testing this feature for the following:
 John
 
 **Colleagues:**
-Ken
-John
-Bill Soule
-JoAnn Wu
+Ken, John, Bill Soule, JoAnn Wu
